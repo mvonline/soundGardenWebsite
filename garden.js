@@ -104,7 +104,7 @@ document.querySelectorAll('[data-store]').forEach(btn => {
   });
 });
 
-// Respect ?lang=sv|fa|ar|en or saved preference
+// Prefer a supported ?lang over the saved preference
 const queryLang = new URLSearchParams(location.search).get('lang');
 let savedLang = null;
 try { savedLang = localStorage.getItem('sg_landing_lang'); } catch (_) {}
@@ -116,7 +116,7 @@ document.querySelectorAll('[data-note]').forEach(key => {
   const note = new Audio('assets/note_' + key.dataset.note + '.wav');
   note.preload = 'none';
   note.volume = .35;
-  key.onclick = () => {
+  function playNote() {
     const flower = key.querySelector('svg');
     flower.getAnimations().forEach(a => a.cancel());
     flower.animate(reduced.matches ? [{scale:1},{scale:1.04},{scale:1}] :
@@ -124,8 +124,21 @@ document.querySelectorAll('[data-note]').forEach(key => {
     lastNote?.pause();
     lastNote = note;
     note.currentTime = 0;
-    note.play().catch(() => {});
-  };
+    return note.play();
+  }
+
+  let playedOnHover = false;
+  key.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    playedOnHover = true;
+    // A fresh tab may block audio until the first user activation.
+    playNote().catch(() => { playedOnHover = false; });
+  });
+  key.addEventListener('pointerleave', () => { playedOnHover = false; });
+  key.addEventListener('click', event => {
+    if (playedOnHover && event.detail && event.pointerType !== 'touch') return;
+    playNote().catch(() => {});
+  });
 });
 const scene = document.querySelector('#scene');
 const preview = document.querySelector('#preview');

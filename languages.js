@@ -59,9 +59,11 @@ const COPY = {
     "last": "into bloom.",
     "try": "Play a tune",
     "tune": "Play the flower piano",
-    "hint": "Tap a flower to hear a note. Try a little tune together.",
+    "hint": "Hover over a flower or tap it to play a note.",
     "preview": "Watch the meadow",
-    "stop": "Stop preview"
+    "stop": "Stop preview",
+    "musicTitle": "Can we turn off the music?",
+    "musicDesc": "Six original themes follow you through the garden. The music pauses for listening and singing games. You can mute music and sound effects separately."
   },
   "sv": {
     "dir": "ltr",
@@ -123,9 +125,11 @@ const COPY = {
     "last": "blomman slår ut.",
     "try": "Spela en låt",
     "tune": "Spela på blompianot",
-    "hint": "Tryck på en blomma för att höra en ton. Spela en liten melodi tillsammans.",
+    "hint": "Håll pekaren över en blomma eller tryck på den för att spela en ton.",
     "preview": "Se ängen",
-    "stop": "Stoppa"
+    "stop": "Stoppa",
+    "musicTitle": "Kan vi stänga av musiken?",
+    "musicDesc": "Sex originalmelodier följer med genom trädgården. Musiken pausar i lyssnings- och sånglekar. Du kan stänga av musik och ljudeffekter var för sig."
   },
   "fa": {
     "dir": "rtl",
@@ -187,9 +191,11 @@ const COPY = {
     "last": "گل باز شود.",
     "try": "آهنگ بزنید",
     "tune": "پیانوی گل‌ها را امتحان کنید",
-    "hint": "هر گل یک صدا دارد. گل‌ها را لمس کنید و با هم آهنگ بسازید.",
+    "hint": "برای نواختن یک نت، نشانگر را روی گل ببرید یا آن را لمس کنید.",
     "preview": "نمایش چمنزار",
-    "stop": "توقف نمایش"
+    "stop": "توقف نمایش",
+    "musicTitle": "می‌توانیم موسیقی را قطع کنیم؟",
+    "musicDesc": "شش آهنگ اختصاصی در باغ همراه شماست. هنگام بازی‌های شنیداری و آواز، موسیقی متوقف می‌شود. می‌توانید موسیقی و جلوه‌های صوتی را جداگانه قطع کنید."
   },
   "ar": {
     "dir": "rtl",
@@ -251,9 +257,11 @@ const COPY = {
     "last": "الزهرة.",
     "try": "اعزف لحناً",
     "tune": "جرّب بيانو الزهور",
-    "hint": "المس زهرة لسماع نغمة. اعزفوا لحناً معاً.",
+    "hint": "مرّر المؤشر فوق زهرة أو المسها لعزف نغمة.",
     "preview": "شاهد المرج",
-    "stop": "إيقاف العرض"
+    "stop": "إيقاف العرض",
+    "musicTitle": "هل يمكننا إيقاف الموسيقى؟",
+    "musicDesc": "ترافقكم ست مقطوعات أصلية في الحديقة. تتوقف الموسيقى أثناء ألعاب الاستماع والغناء. يمكنكم كتم الموسيقى والمؤثرات الصوتية كلًّا على حدة."
   },
   "es": {
     "dir": "ltr",
@@ -320,9 +328,11 @@ const COPY = {
     "last": "una flor.",
     "try": "Toca una melodía",
     "tune": "Toca el piano de flores",
-    "hint": "Toca una flor para escuchar una nota. Probemos una pequeña melodía juntos.",
+    "hint": "Pasa el cursor sobre una flor o tócala para tocar una nota.",
     "preview": "Ver la pradera",
-    "stop": "Detener vista previa"
+    "stop": "Detener vista previa",
+    "musicTitle": "¿Podemos apagar la música?",
+    "musicDesc": "Seis melodías originales te acompañan por el jardín. La música se pausa en los juegos de escucha y canto. Puedes silenciar la música y los efectos por separado."
   },
   "de": {
     "dir": "ltr",
@@ -389,9 +399,11 @@ const COPY = {
     "last": "zum Blühen.",
     "try": "Spiel eine Melodie",
     "tune": "Spiel das Blumenklavier",
-    "hint": "Tippe eine Blume an für einen Ton. Probiert gemeinsam eine kleine Melodie.",
+    "hint": "Fahre mit der Maus über eine Blume oder tippe sie an, um einen Ton zu spielen.",
     "preview": "Wiese ansehen",
-    "stop": "Vorschau stoppen"
+    "stop": "Vorschau stoppen",
+    "musicTitle": "Können wir die Musik ausschalten?",
+    "musicDesc": "Sechs eigene Melodien begleiten euch durch den Garten. Bei Hör- und Singspielen pausiert die Musik. Musik und Soundeffekte lassen sich getrennt ausschalten."
   },
   "fr": {
     "dir": "ltr",
@@ -458,9 +470,11 @@ const COPY = {
     "last": "une fleur.",
     "try": "Jouer un air",
     "tune": "Jouez du piano fleuri",
-    "hint": "Touchez une fleur pour entendre une note. Essayez une petite mélodie ensemble.",
+    "hint": "Survole une fleur ou touche-la pour jouer une note.",
     "preview": "Voir la prairie",
-    "stop": "Arrêter l’aperçu"
+    "stop": "Arrêter l’aperçu",
+    "musicTitle": "Peut-on couper la musique ?",
+    "musicDesc": "Six mélodies originales vous accompagnent au jardin. La musique fait une pause pendant les jeux d’écoute et de chant. Vous pouvez couper séparément la musique et les effets sonores."
   },
   "it": {
     "dir": "ltr",
@@ -527,9 +541,11 @@ const COPY = {
     "last": "un fiore.",
     "try": "Suona una melodia",
     "tune": "Suona il piano dei fiori",
-    "hint": "Tocca un fiore per sentire una nota. Provate insieme una piccola melodia.",
+    "hint": "Passa il cursore su un fiore o toccalo per suonare una nota.",
     "preview": "Guarda il prato",
-    "stop": "Ferma anteprima"
+    "stop": "Ferma anteprima",
+    "musicTitle": "Possiamo spegnere la musica?",
+    "musicDesc": "Sei melodie originali ti accompagnano in giardino. La musica si ferma durante i giochi di ascolto e canto. Puoi disattivare separatamente musica ed effetti sonori."
   },
   "tr": {
     "dir": "ltr",
@@ -596,9 +612,11 @@ const COPY = {
     "last": "çiçek açsın.",
     "try": "Melodi çal",
     "tune": "Çiçek piyanosunu dene",
-    "hint": "Bir nota duymak için çiçeğe dokunun. Birlikte küçük bir melodi çalın.",
+    "hint": "Bir nota çalmak için imleci bir çiçeğin üzerine getir veya çiçeğe dokun.",
     "preview": "Çayırı izle",
-    "stop": "Önizlemeyi durdur"
+    "stop": "Önizlemeyi durdur",
+    "musicTitle": "Müziği kapatabilir miyiz?",
+    "musicDesc": "Bahçede size altı özgün melodi eşlik eder. Dinleme ve şarkı söyleme oyunlarında müzik duraklar. Müziği ve ses efektlerini ayrı ayrı kapatabilirsiniz."
   },
   "ja": {
     "dir": "ltr",
@@ -665,9 +683,11 @@ const COPY = {
     "last": "咲かせよう。",
     "try": "メロディを弾く",
     "tune": "お花ピアノを弾いてみよう",
-    "hint": "お花をタップすると音が鳴ります。親子で小さなメロディを鳴らしてみよう。",
+    "hint": "花にカーソルを合わせるか、タップすると音が鳴ります。",
     "preview": "お花畑を見る",
-    "stop": "プレビューを止める"
+    "stop": "プレビューを止める",
+    "musicTitle": "音楽を消せますか？",
+    "musicDesc": "庭では6曲のオリジナル曲が流れます。音を聴いたり歌ったりする遊びでは音楽が一時停止します。音楽と効果音は別々に消せます。"
   },
   "zh": {
     "dir": "ltr",
@@ -734,8 +754,10 @@ const COPY = {
     "last": "一朵花。",
     "try": "弹一段旋律",
     "tune": "试试花朵钢琴",
-    "hint": "轻点一朵花就能听见音符，一起弹一段小旋律吧。",
+    "hint": "将鼠标悬停在花朵上或轻触花朵，即可弹奏一个音符。",
     "preview": "预览草地",
-    "stop": "停止预览"
+    "stop": "停止预览",
+    "musicTitle": "可以关闭音乐吗？",
+    "musicDesc": "六首原创乐曲伴你游花园。听音和唱歌游戏开始时，背景音乐会自动暂停。音乐和音效可以分别关闭。"
   }
 };
