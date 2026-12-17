@@ -1,0 +1,10 @@
+@font-face{font-family:GardenArabic;src:url(assets/NotoSansArabic-Regular.ttf);font-display:swap}
+@font-face{font-family:GardenArabic;src:url(assets/NotoSansArabic-Bold.ttf);font-weight:bold;font-display:swap}
+body{margin:0;background:#fffefa;color:#101947;font:17px/2 GardenArabic,Tahoma,sans-serif}
+main{width:min(740px,90%);margin:2rem auto 5rem}
+h1,h2{line-height:1.6}
+h2{font-size:1.25rem;margin-top:2rem}
+a{color:#1047d7;text-underline-offset:5px}
+ul{padding-inline-start:1.4rem}
+li{margin-block:.75rem}
+.summary{background:#d8f6bf;padding:1rem;border-radius:1rem}

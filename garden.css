@@ -181,3 +181,5 @@ html[dir=rtl] .store-btn-name{font-family:Arial,sans-serif}
  .ribbon span,.plan-row,.footer-links{overflow-wrap:anywhere}
  .footer-links{flex-wrap:wrap;justify-content:center}
 }
+html:lang(fa) .store-btn{direction:rtl;text-align:right}
+html:lang(fa) .store-btn-name,html:lang(fa) .keys button{font-family:GardenArabic,Tahoma,sans-serif;line-height:1.6}

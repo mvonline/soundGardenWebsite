@@ -58,6 +58,31 @@ function syncStoreButtons() {
   });
 }
 
+const defaultTitle = document.title;
+function localizeControls(lang, c) {
+  document.title = c.pageTitle || defaultTitle;
+  document.querySelector('select').setAttribute('aria-label', c.languageLabel || 'Language');
+  document.getElementById('world-tabs').setAttribute('aria-label', c.worldsHeading);
+  document.querySelectorAll('[data-alt]').forEach(img => {
+    img.dataset.originalAlt ??= img.alt;
+    img.alt = c[img.dataset.alt] || img.dataset.originalAlt;
+  });
+  document.querySelectorAll('[data-store]').forEach(button => {
+    const ios = button.dataset.store === 'appStore';
+    button.querySelector('.store-btn-name').textContent = ios
+      ? c.appStore || 'App Store' : c.googlePlay || 'Google Play';
+  });
+  document.querySelectorAll('[data-note]').forEach((key, index) => {
+    const note = key.dataset.note.toUpperCase();
+    const label = c.notes?.[index];
+    key.querySelector('span').textContent = label || note[0];
+    key.setAttribute('aria-label', label ? label + ' ' + (index === 7 ? '۵' : '۴') : note);
+  });
+  const suffix = lang === 'fa' ? '-fa.html' : '.html';
+  document.querySelector('[data-i18n="footerPrivacy"]').href = 'privacy' + suffix;
+  document.querySelector('[data-i18n="footerTerms"]').href = 'terms' + suffix;
+}
+
 function applyLanguage(lang) {
   if (!COPY[lang]) lang = 'en';
   currentLang = lang;
@@ -66,6 +91,7 @@ function applyLanguage(lang) {
   document.documentElement.dir = c.dir;
 
   document.querySelector('select').value = lang;
+  localizeControls(lang, c);
 
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
@@ -85,7 +111,12 @@ function applyLanguage(lang) {
   try { localStorage.setItem('sg_landing_lang', lang); } catch (_) {}
 }
 
-document.querySelector('select').onchange = e => applyLanguage(e.target.value);
+document.querySelector('select').onchange = e => {
+  applyLanguage(e.target.value);
+  const url = new URL(location.href);
+  url.searchParams.set('lang', currentLang);
+  if (url.protocol !== 'file:') history.replaceState(null, '', url);
+};
 
 document.querySelectorAll('[data-store]').forEach(btn => {
   btn.addEventListener('click', e => {
