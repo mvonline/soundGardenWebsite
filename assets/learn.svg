@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-41 -41 82 82">
+      <g transform="translate(0 2) scale(0.88)">
+        <rect x="-30" y="-24" width="28" height="28" rx="8" fill="#ff8a80" stroke="#ffffff" stroke-width="2.4"/>
+        <text x="-16" y="-3" text-anchor="middle" font-size="20" font-weight="800" fill="#ffffff">A</text>
+        <rect x="2" y="-14" width="28" height="28" rx="8" fill="#5cb8e4" stroke="#ffffff" stroke-width="2.4"/>
+        <polygon points="16,-9 19,-1 27,-1 21,4 23,12 16,7 9,12 11,4 5,-1 13,-1" fill="#fff7be"/>
+        <circle cx="-12" cy="20" r="10" fill="#ffd859" stroke="#ffffff" stroke-width="2.2"/>
+      </g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-41 -41 82 82">
+      <g transform="translate(0 4) scale(0.86)">
+        <path d="M-24 -20A16 16 0 1 0 -10 2A12 12 0 1 1 -24 -20Z" fill="#ffe885"/>
+        <use href="#star" x="22" y="-22" transform="scale(.72)"/>
+        <rect x="-10" y="-2" width="38" height="26" rx="6" fill="#fff7e2" stroke="#c78e5c" stroke-width="2.2"/>
+        <polygon points="-15,0 9,-20 33,0" fill="#f07e73" stroke="#c2564e" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="9" cy="10" r="5.5" fill="#ffe685"/>
+      </g></svg>
