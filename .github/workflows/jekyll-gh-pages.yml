@@ -30,15 +30,15 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Version landing assets for browser and CDN caches
+        run: |
+          sed -i -E "s@(garden\.css|garden\.js|languages\.js|worlds\.js)\x22@\1?v=${GITHUB_SHA}\x22@g" index.html
+          sed -i "s/\.wav'/.wav?v=${GITHUB_SHA}'/g" garden.js
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
-      - name: Version landing assets for browser and CDN caches
-        run: |
-          sed -i -E "s@(garden\.css|garden\.js|languages\.js|worlds\.js)\x22@\1?v=${GITHUB_SHA}\x22@g" _site/index.html
-          sed -i "s/\.wav'/.wav?v=${GITHUB_SHA}'/g" _site/garden.js
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
