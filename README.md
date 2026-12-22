@@ -2,7 +2,9 @@
 
 The static landing page presents 53 offline games across eight worlds in 11 languages. All games are open for the first seven days. One game per world stays free, including My Little Garden in the Studio.
 
-The app has six original background themes. Music pauses during listening and singing games. Families can mute music and sound effects independently. The landing page demonstrates the flower piano and meadow without requesting microphone access or using analytics.
+Version 1.1.0 adds Milo and Lila’s home, a garden, a local album and six islands. The paw on the main map opens the house. The book in each of the 53 games opens three optional variations. The landing section uses the existing friends and world illustrations. Verify the copy in all 11 languages and keep publication aligned with app availability.
+
+Background music keeps playing as you move between screens. Music pauses during listening and singing games. Families can mute music and sound effects independently. The landing page demonstrates the flower piano and meadow without requesting microphone access or using analytics.
 
 The [watercolor design guide](../.agents/skills/sound-garden-watercolor/SKILL.md) covers the art and sound direction. The hero uses `assets/sky-garden.webp`. Keep both cats on the right half of the source image so the phone crop shows both faces. Desktop RTL mirrors only the artwork. The eight site-specific WAVs use a short pitch sweep over a steady musical note. App samples are independent.
 

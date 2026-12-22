@@ -185,3 +185,19 @@ html[dir=rtl] .store-btn-name{font-family:Arial,sans-serif}
 }
 html:lang(fa) .store-btn{direction:rtl;text-align:right}
 html:lang(fa) .store-btn-name,html:lang(fa) .keys button{font-family:GardenArabic,Tahoma,sans-serif;line-height:1.6}
+
+/* Milo and Lila's shelf of keepsakes */
+#little-home{display:grid;grid-template-columns:1fr 1.1fr;gap:7%;align-items:center;padding-bottom:0}
+#little-home p+p{margin-top:1em}
+.life-art{position:relative;isolation:isolate;aspect-ratio:1.16;display:grid;place-items:center}
+.life-art:before{content:"";position:absolute;inset:8% 2% 5%;border-radius:49% 53% 40% 43%;background:radial-gradient(ellipse at 38% 36%,#fff5b4 16%,#ffda88 77%,#ffbc80);transform:rotate(-5deg);z-index:-1}
+.life-art .family{width:93%;filter:drop-shadow(0 7px 3px #8f4c2526)}
+.life-art .keepsake{position:absolute;width:20%;border-radius:44% 56% 50% 48%;border:4px solid white;padding:1.5%;box-shadow:0 6px 0 #654c6422}
+.life-art :nth-child(2){left:2%;top:12%;background:#c9e8fc;transform:rotate(-12deg)}
+.life-art :nth-child(3){right:5%;top:0;background:#fbdbe9;transform:rotate(12deg)}
+.life-art :nth-child(4){right:9%;bottom:0;background:#c7f7dc;transform:rotate(9deg)}
+@media(max-width:760px){
+ #little-home{grid-template-columns:1fr;gap:28px}
+ .life-art{width:min(90%,400px);margin:auto}
+}
+.life-version{display:inline-block;margin-bottom:16px;padding:4px 14px;background:#d8f6df;color:#14614f;border-radius:20px;font:600 16px/1.6 var(--head)}

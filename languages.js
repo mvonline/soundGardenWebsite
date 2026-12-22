@@ -1,5 +1,8 @@
 const COPY = {
   "en": {
+    "lifeTitle": "A home for little discoveries",
+    "lifeBody": "Tap the paw to visit Milo and Lila. Choose their outfits, grow a garden and explore six islands together.",
+    "lifeMore": "Open the book in any of the 53 games to try three playful variations. Bring a keepsake home and tap it to play again. The album stays on your device.",
     "dir": "ltr",
     "brandName": "Sound Garden",
     "navHow": "How it works",
@@ -63,9 +66,12 @@ const COPY = {
     "preview": "Watch the meadow",
     "stop": "Stop preview",
     "musicTitle": "Can we turn off the music?",
-    "musicDesc": "Six original themes follow you through the garden. The music pauses for listening and singing games. You can mute music and sound effects separately."
+    "musicDesc": "Background music keeps playing as you move between screens. The music pauses for listening and singing games. You can mute music and sound effects separately."
   },
   "sv": {
+    "lifeTitle": "Ett hem för små upptäckter",
+    "lifeBody": "Tryck på tassen och hälsa på Milo och Lila. Välj kläder, odla en trädgård och upptäck sex öar tillsammans.",
+    "lifeMore": "Öppna boken i vart och ett av de 53 spelen för att prova tre varianter. Ta med ett minne hem och tryck på det för att leka igen. Albumet stannar på din enhet.",
     "dir": "ltr",
     "brandName": "Ljudträdgården",
     "navHow": "Så funkar det",
@@ -129,9 +135,12 @@ const COPY = {
     "preview": "Se ängen",
     "stop": "Stoppa",
     "musicTitle": "Kan vi stänga av musiken?",
-    "musicDesc": "Sex originalmelodier följer med genom trädgården. Musiken pausar i lyssnings- och sånglekar. Du kan stänga av musik och ljudeffekter var för sig."
+    "musicDesc": "Bakgrundsmusiken fortsätter när du byter skärm. Musiken pausar i lyssnings- och sånglekar. Du kan stänga av musik och ljudeffekter var för sig."
   },
   "fa": {
+    "lifeTitle": "خانه‌ای برای کشف‌های کوچک",
+    "lifeBody": "روی رد پنجه بزنید و به خانهٔ میلو و لیلا بروید. برایشان لباس انتخاب کنید، باغ بسازید و با هم شش جزیره را بگردید.",
+    "lifeMore": "در هر یک از ۵۳ بازی، کتاب را باز کنید و سه حالت تازه را امتحان کنید. یادگاری را به خانه ببرید و با لمس آن دوباره بازی کنید. آلبوم فقط روی دستگاه شما می‌ماند.",
     "dir": "rtl",
     "pageTitle": "باغ صدا | موسیقی و بازی خلاقانه برای کودکان ۲ تا ۵ سال",
     "appStore": "اپ استور",
@@ -203,9 +212,12 @@ const COPY = {
     "preview": "نمایش چمنزار",
     "stop": "توقف نمایش",
     "musicTitle": "می‌توانیم موسیقی را قطع کنیم؟",
-    "musicDesc": "شش آهنگ اختصاصی در باغ همراه شماست. هنگام بازی‌های شنیداری و آواز، موسیقی متوقف می‌شود. می‌توانید موسیقی و جلوه‌های صوتی را جداگانه قطع کنید."
+    "musicDesc": "با جابه‌جایی بین صفحه‌ها، موسیقی پس‌زمینه از همان‌جا ادامه پیدا می‌کند. هنگام بازی‌های شنیداری و آواز، موسیقی متوقف می‌شود. می‌توانید موسیقی و جلوه‌های صوتی را جداگانه قطع کنید."
   },
   "ar": {
+    "lifeTitle": "بيت للاكتشافات الصغيرة",
+    "lifeBody": "المسوا أثر الكف لزيارة ميلو وليلا. اختاروا ملابسهما وازرعوا حديقة واستكشفوا ست جزر معًا.",
+    "lifeMore": "افتحوا الكتاب في كل لعبة من الألعاب الـ٥٣ لتجربة ثلاثة أشكال من اللعب. خذوا تذكارًا إلى البيت والمسوه للعب من جديد. يبقى الألبوم على جهازكم.",
     "dir": "rtl",
     "brandName": "حديقة الصوت",
     "navHow": "طريقة اللعب",
@@ -269,9 +281,12 @@ const COPY = {
     "preview": "شاهد المرج",
     "stop": "إيقاف العرض",
     "musicTitle": "هل يمكننا إيقاف الموسيقى؟",
-    "musicDesc": "ترافقكم ست مقطوعات أصلية في الحديقة. تتوقف الموسيقى أثناء ألعاب الاستماع والغناء. يمكنكم كتم الموسيقى والمؤثرات الصوتية كلًّا على حدة."
+    "musicDesc": "تستمر موسيقى الخلفية عند التنقل بين الشاشات. تتوقف الموسيقى أثناء ألعاب الاستماع والغناء. يمكنكم كتم الموسيقى والمؤثرات الصوتية كلًّا على حدة."
   },
   "es": {
+    "lifeTitle": "Un hogar para pequeños descubrimientos",
+    "lifeBody": "Toca la huella para visitar a Milo y Lila. Elige su ropa, cultiva un jardín y explora seis islas en compañía.",
+    "lifeMore": "Abre el libro en cada uno de los 53 juegos para probar tres variantes. Lleva un recuerdo a casa y tócalo para volver a jugar. El álbum se guarda en tu dispositivo.",
     "dir": "ltr",
     "brandName": "Sound Garden",
     "navHow": "Voz y tacto",
@@ -340,9 +355,12 @@ const COPY = {
     "preview": "Ver la pradera",
     "stop": "Detener vista previa",
     "musicTitle": "¿Podemos apagar la música?",
-    "musicDesc": "Seis melodías originales te acompañan por el jardín. La música se pausa en los juegos de escucha y canto. Puedes silenciar la música y los efectos por separado."
+    "musicDesc": "La música de fondo sigue sonando al cambiar de pantalla. La música se pausa en los juegos de escucha y canto. Puedes silenciar la música y los efectos por separado."
   },
   "de": {
+    "lifeTitle": "Ein Zuhause für kleine Entdeckungen",
+    "lifeBody": "Tippe auf die Pfote und besuche Milo und Lila. Wähle ihre Kleidung aus, lege einen Garten an und erkunde mit ihnen sechs Inseln.",
+    "lifeMore": "Öffne in jedem der 53 Spiele das Buch und probiere drei Varianten aus. Nimm ein Andenken mit nach Hause und tippe es zum Spielen an. Das Album bleibt auf deinem Gerät.",
     "dir": "ltr",
     "brandName": "Sound Garden",
     "navHow": "Stimme & Spiel",
@@ -411,9 +429,12 @@ const COPY = {
     "preview": "Wiese ansehen",
     "stop": "Vorschau stoppen",
     "musicTitle": "Können wir die Musik ausschalten?",
-    "musicDesc": "Sechs eigene Melodien begleiten euch durch den Garten. Bei Hör- und Singspielen pausiert die Musik. Musik und Soundeffekte lassen sich getrennt ausschalten."
+    "musicDesc": "Die Hintergrundmusik läuft beim Seitenwechsel weiter. Bei Hör- und Singspielen pausiert die Musik. Musik und Soundeffekte lassen sich getrennt ausschalten."
   },
   "fr": {
+    "lifeTitle": "Une maison pour les petites découvertes",
+    "lifeBody": "Touche la patte pour rendre visite à Milo et Lila. Choisis leurs tenues, cultive un jardin et explore six îles avec eux.",
+    "lifeMore": "Ouvre le livre dans chacun des 53 jeux pour essayer trois variantes. Rapporte un souvenir à la maison et touche-le pour rejouer. L’album reste sur ton appareil.",
     "dir": "ltr",
     "brandName": "Sound Garden",
     "navHow": "Voix & Toucher",
@@ -482,9 +503,12 @@ const COPY = {
     "preview": "Voir la prairie",
     "stop": "Arrêter l’aperçu",
     "musicTitle": "Peut-on couper la musique ?",
-    "musicDesc": "Six mélodies originales vous accompagnent au jardin. La musique fait une pause pendant les jeux d’écoute et de chant. Vous pouvez couper séparément la musique et les effets sonores."
+    "musicDesc": "La musique de fond continue quand vous changez d’écran. La musique fait une pause pendant les jeux d’écoute et de chant. Vous pouvez couper séparément la musique et les effets sonores."
   },
   "it": {
+    "lifeTitle": "Una casa per le piccole scoperte",
+    "lifeBody": "Tocca la zampa per visitare Milo e Lila. Scegli i loro vestiti, coltiva un giardino ed esplora sei isole insieme a loro.",
+    "lifeMore": "Apri il libro in ciascuno dei 53 giochi per provare tre varianti. Porta a casa un ricordo e toccalo per giocare ancora. L’album resta sul tuo dispositivo.",
     "dir": "ltr",
     "brandName": "Sound Garden",
     "navHow": "Voce e tatto",
@@ -553,9 +577,12 @@ const COPY = {
     "preview": "Guarda il prato",
     "stop": "Ferma anteprima",
     "musicTitle": "Possiamo spegnere la musica?",
-    "musicDesc": "Sei melodie originali ti accompagnano in giardino. La musica si ferma durante i giochi di ascolto e canto. Puoi disattivare separatamente musica ed effetti sonori."
+    "musicDesc": "La musica di sottofondo continua quando cambi schermata. La musica si ferma durante i giochi di ascolto e canto. Puoi disattivare separatamente musica ed effetti sonori."
   },
   "tr": {
+    "lifeTitle": "Küçük keşiflere bir yuva",
+    "lifeBody": "Milo ve Lila’yı ziyaret etmek için pati izine dokun. Kıyafetlerini seç, bahçe yetiştir ve birlikte altı adayı keşfet.",
+    "lifeMore": "53 oyunun her birinde kitabı açıp üç seçeneği dene. Eve bir hatıra getir ve yeniden oynamak için ona dokun. Albüm cihazında kalır.",
     "dir": "ltr",
     "brandName": "Sound Garden",
     "navHow": "Ses ve Dokunma",
@@ -624,9 +651,12 @@ const COPY = {
     "preview": "Çayırı izle",
     "stop": "Önizlemeyi durdur",
     "musicTitle": "Müziği kapatabilir miyiz?",
-    "musicDesc": "Bahçede size altı özgün melodi eşlik eder. Dinleme ve şarkı söyleme oyunlarında müzik duraklar. Müziği ve ses efektlerini ayrı ayrı kapatabilirsiniz."
+    "musicDesc": "Ekranlar arasında geçiş yaparken arka plan müziği devam eder. Dinleme ve şarkı söyleme oyunlarında müzik duraklar. Müziği ve ses efektlerini ayrı ayrı kapatabilirsiniz."
   },
   "ja": {
+    "lifeTitle": "小さな発見が集まるおうち",
+    "lifeBody": "肉球をタップしてミロとリラに会いに行こう。着せ替えや庭づくりを楽しんで、一緒に6つの島を探検しよう。",
+    "lifeMore": "53のゲームで本を開くと、それぞれ3つの遊び方を試せます。思い出の品を家に持ち帰ってタップすると、また遊べます。アルバムは端末内だけに保存されます。",
     "dir": "ltr",
     "brandName": "サウンドガーデン",
     "navHow": "こえとタッチ",
@@ -695,9 +725,12 @@ const COPY = {
     "preview": "お花畑を見る",
     "stop": "プレビューを止める",
     "musicTitle": "音楽を消せますか？",
-    "musicDesc": "庭では6曲のオリジナル曲が流れます。音を聴いたり歌ったりする遊びでは音楽が一時停止します。音楽と効果音は別々に消せます。"
+    "musicDesc": "画面を切り替えても、BGMはそのまま流れ続けます。音を聴いたり歌ったりする遊びでは音楽が一時停止します。音楽と効果音は別々に消せます。"
   },
   "zh": {
+    "lifeTitle": "收藏小发现的家",
+    "lifeBody": "轻点爪印去米洛和莉拉家做客。给它们换装，种一座花园，一起探索六座岛屿。",
+    "lifeMore": "在53个游戏中打开小书，每个游戏都有三种新玩法。把纪念品带回家，轻点它就能再玩一次。相册只保存在你的设备上。",
     "dir": "ltr",
     "brandName": "声音花园",
     "navHow": "声音与触控",
@@ -766,6 +799,6 @@ const COPY = {
     "preview": "预览草地",
     "stop": "停止预览",
     "musicTitle": "可以关闭音乐吗？",
-    "musicDesc": "六首原创乐曲伴你游花园。听音和唱歌游戏开始时，背景音乐会自动暂停。音乐和音效可以分别关闭。"
+    "musicDesc": "切换页面时，背景音乐会继续播放。听音和唱歌游戏开始时，背景音乐会自动暂停。音乐和音效可以分别关闭。"
   }
 };
