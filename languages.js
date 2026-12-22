@@ -66,7 +66,15 @@ const COPY = {
     "preview": "Watch the meadow",
     "stop": "Stop preview",
     "musicTitle": "Can we turn off the music?",
-    "musicDesc": "Background music keeps playing as you move between screens. The music pauses for listening and singing games. You can mute music and sound effects separately."
+    "musicDesc": "Background music keeps playing as you move between screens. The music pauses for listening and singing games. You can mute music and sound effects separately.",
+    "measureTitle": "Explore size, length, weight and water",
+    "measureDesc": "Compare a big and small animal, a short and long caterpillar, a light and heavy object, or cups with different amounts of water. No numbers or timers—just picture-led play.",
+    "varietyTitle": "Discover more picture and star patterns",
+    "varietyDesc": "Connect 30 storybook drawings and weave twelve different constellations. The child chooses when to see another.",
+    "creativeTitle": "Make, change and undo",
+    "creativeDesc": "Build layered cakes, switch pizza pans and ice-cream cones, paint pottery and pour sand. Each action changes the picture, and the child chooses when to try another.",
+    "puzzleTitle": "Build a new animal puzzle",
+    "puzzleDesc": "Choose a 2-, 4-, 6- or 8-piece board, then tap a piece and its place or drag it there. Explore 24 animals and pick another when ready."
   },
   "sv": {
     "lifeTitle": "Ett hem för små upptäckter",
@@ -135,7 +143,15 @@ const COPY = {
     "preview": "Se ängen",
     "stop": "Stoppa",
     "musicTitle": "Kan vi stänga av musiken?",
-    "musicDesc": "Bakgrundsmusiken fortsätter när du byter skärm. Musiken pausar i lyssnings- och sånglekar. Du kan stänga av musik och ljudeffekter var för sig."
+    "musicDesc": "Bakgrundsmusiken fortsätter när du byter skärm. Musiken pausar i lyssnings- och sånglekar. Du kan stänga av musik och ljudeffekter var för sig.",
+    "measureTitle": "Utforska storlek, längd, vikt och vatten",
+    "measureDesc": "Jämför stora och små djur, korta och långa larver, lätta och tunga saker och koppar med olika mycket vatten. Utan siffror eller tidspress.",
+    "varietyTitle": "Upptäck fler bilder och stjärnmönster",
+    "varietyDesc": "Koppla ihop 30 bilder och väv tolv olika stjärnbilder. Barnet väljer själv när det är dags för nästa.",
+    "creativeTitle": "Skapa, ändra och gör om",
+    "creativeDesc": "Bygg tårtor i flera lager, byt pizzabotten och glassbägare, måla keramik och häll sand. Varje val ändrar bilden, och barnet bestämmer när det vill prova något nytt.",
+    "puzzleTitle": "Lägg ett nytt djurpussel",
+    "puzzleDesc": "Välj ett pussel med 2, 4, 6 eller 8 bitar. Tryck på en bit och dess plats eller dra den dit. Upptäck 24 djur och välj ett nytt när du vill."
   },
   "fa": {
     "lifeTitle": "خانه‌ای برای کشف‌های کوچک",
@@ -212,7 +228,15 @@ const COPY = {
     "preview": "نمایش چمنزار",
     "stop": "توقف نمایش",
     "musicTitle": "می‌توانیم موسیقی را قطع کنیم؟",
-    "musicDesc": "با جابه‌جایی بین صفحه‌ها، موسیقی پس‌زمینه از همان‌جا ادامه پیدا می‌کند. هنگام بازی‌های شنیداری و آواز، موسیقی متوقف می‌شود. می‌توانید موسیقی و جلوه‌های صوتی را جداگانه قطع کنید."
+    "musicDesc": "با جابه‌جایی بین صفحه‌ها، موسیقی پس‌زمینه از همان‌جا ادامه پیدا می‌کند. هنگام بازی‌های شنیداری و آواز، موسیقی متوقف می‌شود. می‌توانید موسیقی و جلوه‌های صوتی را جداگانه قطع کنید.",
+    "measureTitle": "اندازه، طول، وزن و آب را کشف کنید",
+    "measureDesc": "حیوان بزرگ و کوچک، کرم کوتاه و بلند، چیز سبک و سنگین و ظرف‌های پُر و کم‌آب را با هم مقایسه کنید؛ بدون عدد و زمان‌سنج.",
+    "varietyTitle": "شکل‌ها و نقش‌های ستاره‌ای تازه را کشف کنید",
+    "varietyDesc": "۳۰ تصویر داستانی را با وصل کردن نقطه‌ها کامل کنید و دوازده صورت فلکی متفاوت بسازید. کودک خودش زمان رفتن به بعدی را انتخاب می‌کند.",
+    "creativeTitle": "بسازید، تغییر دهید و برگردانید",
+    "creativeDesc": "کیک چندلایه بسازید، شکل پیتزا و قیف بستنی را عوض کنید، سفال را رنگ کنید و شن رنگی بریزید. هر انتخاب تصویر را تغییر می‌دهد و کودک خودش زمان تجربه بعدی را انتخاب می‌کند.",
+    "puzzleTitle": "یک پازل حیوان تازه بسازید",
+    "puzzleDesc": "پازل ۲، ۴، ۶ یا ۸ تکه را انتخاب کنید. هر تکه را به جای خودش بزنید یا بکشید. ۲۴ حیوان را ببینید و هر وقت خواستید یکی دیگر انتخاب کنید."
   },
   "ar": {
     "lifeTitle": "بيت للاكتشافات الصغيرة",
@@ -281,7 +305,15 @@ const COPY = {
     "preview": "شاهد المرج",
     "stop": "إيقاف العرض",
     "musicTitle": "هل يمكننا إيقاف الموسيقى؟",
-    "musicDesc": "تستمر موسيقى الخلفية عند التنقل بين الشاشات. تتوقف الموسيقى أثناء ألعاب الاستماع والغناء. يمكنكم كتم الموسيقى والمؤثرات الصوتية كلًّا على حدة."
+    "musicDesc": "تستمر موسيقى الخلفية عند التنقل بين الشاشات. تتوقف الموسيقى أثناء ألعاب الاستماع والغناء. يمكنكم كتم الموسيقى والمؤثرات الصوتية كلًّا على حدة.",
+    "measureTitle": "اكتشفوا الحجم والطول والوزن والماء",
+    "measureDesc": "قارنوا بين حيوان كبير وآخر صغير، ويرقة قصيرة وأخرى طويلة، وشيء خفيف وآخر ثقيل، وأكواب فيها كميات مختلفة من الماء. بلا أرقام أو مؤقتات.",
+    "varietyTitle": "اكتشفوا رسوماً وأنماط نجوم جديدة",
+    "varietyDesc": "صلوا نقاط ٣٠ رسماً قصصياً واكتشفوا اثني عشر برجاً مختلفاً. يختار الطفل وقت الانتقال إلى الرسم التالي.",
+    "creativeTitle": "اصنع وغيّر وأعِد",
+    "creativeDesc": "اصنع كعكة بطبقات، وغيّر شكل البيتزا ومخروط الآيس كريم، وزيّن الفخار واسكب الرمل. يغيّر كل اختيار الصورة، ويقرر الطفل متى يجرب شيئاً آخر.",
+    "puzzleTitle": "ركّب أحجية حيوان جديدة",
+    "puzzleDesc": "اختر لغزاً من قطعتين أو أربع أو ست أو ثماني قطع. اضغط القطعة ومكانها أو اسحبها. اكتشف ٢٤ حيواناً واختر غيره متى شئت."
   },
   "es": {
     "lifeTitle": "Un hogar para pequeños descubrimientos",
@@ -355,7 +387,15 @@ const COPY = {
     "preview": "Ver la pradera",
     "stop": "Detener vista previa",
     "musicTitle": "¿Podemos apagar la música?",
-    "musicDesc": "La música de fondo sigue sonando al cambiar de pantalla. La música se pausa en los juegos de escucha y canto. Puedes silenciar la música y los efectos por separado."
+    "musicDesc": "La música de fondo sigue sonando al cambiar de pantalla. La música se pausa en los juegos de escucha y canto. Puedes silenciar la música y los efectos por separado.",
+    "measureTitle": "Descubre tamaño, longitud, peso y agua",
+    "measureDesc": "Compara animales grandes y pequeños, orugas cortas y largas, objetos ligeros y pesados, y vasos con distinta cantidad de agua. Sin números ni temporizadores.",
+    "varietyTitle": "Descubre más dibujos y figuras de estrellas",
+    "varietyDesc": "Une los puntos de 30 dibujos de cuento y descubre doce constelaciones distintas. El niño elige cuándo pasar a otra.",
+    "creativeTitle": "Crea, cambia y vuelve a probar",
+    "creativeDesc": "Construye tartas por capas, cambia la forma de la pizza y del helado, decora cerámica y vierte arena. Cada elección transforma la imagen y el niño decide cuándo probar otra cosa.",
+    "puzzleTitle": "Completa otro puzle de animales",
+    "puzzleDesc": "Elige un puzle de 2, 4, 6 u 8 piezas. Toca una pieza y su lugar o arrástrala. Descubre 24 animales y elige otro cuando quieras."
   },
   "de": {
     "lifeTitle": "Ein Zuhause für kleine Entdeckungen",
@@ -429,7 +469,15 @@ const COPY = {
     "preview": "Wiese ansehen",
     "stop": "Vorschau stoppen",
     "musicTitle": "Können wir die Musik ausschalten?",
-    "musicDesc": "Die Hintergrundmusik läuft beim Seitenwechsel weiter. Bei Hör- und Singspielen pausiert die Musik. Musik und Soundeffekte lassen sich getrennt ausschalten."
+    "musicDesc": "Die Hintergrundmusik läuft beim Seitenwechsel weiter. Bei Hör- und Singspielen pausiert die Musik. Musik und Soundeffekte lassen sich getrennt ausschalten.",
+    "measureTitle": "Größe, Länge, Gewicht und Wasser entdecken",
+    "measureDesc": "Vergleiche große und kleine Tiere, kurze und lange Raupen, leichte und schwere Dinge sowie Becher mit unterschiedlich viel Wasser. Ohne Zahlen und Zeitdruck.",
+    "varietyTitle": "Entdecke mehr Bilder und Sternmuster",
+    "varietyDesc": "Verbinde Punkte zu 30 Bilderbuchmotiven und entdecke zwölf verschiedene Sternbilder. Das Kind entscheidet selbst, wann es weitergeht.",
+    "creativeTitle": "Gestalten, verändern und neu versuchen",
+    "creativeDesc": "Baue mehrschichtige Kuchen, wechsle Pizzaform und Eistüte, bemale Keramik und schichte Sand. Jede Wahl verändert das Bild; das Kind entscheidet, wann es etwas Neues ausprobiert.",
+    "puzzleTitle": "Lege ein neues Tierpuzzle",
+    "puzzleDesc": "Wähle ein Puzzle mit 2, 4, 6 oder 8 Teilen. Tippe auf ein Teil und seinen Platz oder ziehe es dorthin. Entdecke 24 Tiere und wähle jederzeit ein neues."
   },
   "fr": {
     "lifeTitle": "Une maison pour les petites découvertes",
@@ -503,7 +551,15 @@ const COPY = {
     "preview": "Voir la prairie",
     "stop": "Arrêter l’aperçu",
     "musicTitle": "Peut-on couper la musique ?",
-    "musicDesc": "La musique de fond continue quand vous changez d’écran. La musique fait une pause pendant les jeux d’écoute et de chant. Vous pouvez couper séparément la musique et les effets sonores."
+    "musicDesc": "La musique de fond continue quand vous changez d’écran. La musique fait une pause pendant les jeux d’écoute et de chant. Vous pouvez couper séparément la musique et les effets sonores.",
+    "measureTitle": "Découvrir la taille, la longueur, le poids et l’eau",
+    "measureDesc": "Compare de grands et petits animaux, des chenilles courtes et longues, des objets légers et lourds et des verres plus ou moins remplis. Sans chiffres ni minuteur.",
+    "varietyTitle": "Découvrir d’autres dessins et constellations",
+    "varietyDesc": "Relie les points de 30 dessins et découvre douze constellations différentes. L’enfant choisit quand passer à la suivante.",
+    "creativeTitle": "Créer, changer et recommencer",
+    "creativeDesc": "Empile les couches d’un gâteau, change la forme de la pizza et du cornet, décore la poterie et verse le sable. Chaque choix transforme l’image et l’enfant décide quand continuer.",
+    "puzzleTitle": "Fais un nouveau puzzle d’animaux",
+    "puzzleDesc": "Choisis un puzzle de 2, 4, 6 ou 8 pièces. Touche une pièce puis sa place, ou fais-la glisser. Découvre 24 animaux et choisis-en un autre quand tu veux."
   },
   "it": {
     "lifeTitle": "Una casa per le piccole scoperte",
@@ -577,7 +633,15 @@ const COPY = {
     "preview": "Guarda il prato",
     "stop": "Ferma anteprima",
     "musicTitle": "Possiamo spegnere la musica?",
-    "musicDesc": "La musica di sottofondo continua quando cambi schermata. La musica si ferma durante i giochi di ascolto e canto. Puoi disattivare separatamente musica ed effetti sonori."
+    "musicDesc": "La musica di sottofondo continua quando cambi schermata. La musica si ferma durante i giochi di ascolto e canto. Puoi disattivare separatamente musica ed effetti sonori.",
+    "measureTitle": "Scopri dimensioni, lunghezza, peso e acqua",
+    "measureDesc": "Confronta animali grandi e piccoli, bruchi corti e lunghi, oggetti leggeri e pesanti e bicchieri con diverse quantità d’acqua. Senza numeri o timer.",
+    "varietyTitle": "Scopri altri disegni e costellazioni",
+    "varietyDesc": "Unisci i punti per completare 30 disegni e scopri dodici costellazioni diverse. Il bambino sceglie quando passare alla prossima.",
+    "creativeTitle": "Crea, cambia e riprova",
+    "creativeDesc": "Costruisci torte a strati, cambia forma alla pizza e al cono gelato, decora la ceramica e versa la sabbia. Ogni scelta cambia l’immagine e il bambino decide quando provare altro.",
+    "puzzleTitle": "Completa un nuovo puzzle di animali",
+    "puzzleDesc": "Scegli un puzzle da 2, 4, 6 o 8 pezzi. Tocca un pezzo e il suo posto, oppure trascinalo. Scopri 24 animali e scegline un altro quando vuoi."
   },
   "tr": {
     "lifeTitle": "Küçük keşiflere bir yuva",
@@ -651,7 +715,15 @@ const COPY = {
     "preview": "Çayırı izle",
     "stop": "Önizlemeyi durdur",
     "musicTitle": "Müziği kapatabilir miyiz?",
-    "musicDesc": "Ekranlar arasında geçiş yaparken arka plan müziği devam eder. Dinleme ve şarkı söyleme oyunlarında müzik duraklar. Müziği ve ses efektlerini ayrı ayrı kapatabilirsiniz."
+    "musicDesc": "Ekranlar arasında geçiş yaparken arka plan müziği devam eder. Dinleme ve şarkı söyleme oyunlarında müzik duraklar. Müziği ve ses efektlerini ayrı ayrı kapatabilirsiniz.",
+    "measureTitle": "Boyut, uzunluk, ağırlık ve suyu keşfet",
+    "measureDesc": "Büyük ve küçük hayvanları, kısa ve uzun tırtılları, hafif ve ağır nesneleri ve farklı miktarda su bulunan bardakları karşılaştır. Sayı veya zamanlayıcı yok.",
+    "varietyTitle": "Yeni resimleri ve yıldız desenlerini keşfet",
+    "varietyDesc": "30 masal resmini noktaları birleştirerek tamamla ve on iki farklı takımyıldızı keşfet. Sonrakine ne zaman geçeceğine çocuk karar verir.",
+    "creativeTitle": "Yap, değiştir ve yeniden dene",
+    "creativeDesc": "Katlı pastalar yap, pizza ve külah şeklini değiştir, seramiği boya ve kum dök. Her seçim resmi değiştirir; çocuk başka bir şey denemeye ne zaman hazır olduğuna karar verir.",
+    "puzzleTitle": "Yeni bir hayvan yapbozu yap",
+    "puzzleDesc": "2, 4, 6 veya 8 parçalı bir yapboz seçin. Parçaya ve yerine dokunun ya da sürükleyin. 24 hayvanı keşfedin, istediğinizde yenisini seçin."
   },
   "ja": {
     "lifeTitle": "小さな発見が集まるおうち",
@@ -725,7 +797,15 @@ const COPY = {
     "preview": "お花畑を見る",
     "stop": "プレビューを止める",
     "musicTitle": "音楽を消せますか？",
-    "musicDesc": "画面を切り替えても、BGMはそのまま流れ続けます。音を聴いたり歌ったりする遊びでは音楽が一時停止します。音楽と効果音は別々に消せます。"
+    "musicDesc": "画面を切り替えても、BGMはそのまま流れ続けます。音を聴いたり歌ったりする遊びでは音楽が一時停止します。音楽と効果音は別々に消せます。",
+    "measureTitle": "大きさ・長さ・重さ・水をくらべよう",
+    "measureDesc": "大きい動物と小さい動物、短いイモムシと長いイモムシ、軽いものと重いもの、水の量が違うコップをくらべます。数字やタイマーはありません。",
+    "varietyTitle": "絵や星のパターンをもっと見つけよう",
+    "varietyDesc": "30種類の絵を点でつなぎ、12種類の星座を作ろう。次へ進むタイミングは子どもが選べます。",
+    "creativeTitle": "作って、変えて、やり直そう",
+    "creativeDesc": "何段ものケーキを作り、ピザやアイスの形を変え、陶器に色をぬり、砂を重ねよう。選ぶたびに絵が変わり、次に進むタイミングは子どもが決められるよ。",
+    "puzzleTitle": "新しいどうぶつパズルを作ろう",
+    "puzzleDesc": "2・4・6・8ピースから選ぼう。ピースと置き場所をタップするか、ドラッグしてね。24種類の動物を見つけて、好きなときに次へ進もう。"
   },
   "zh": {
     "lifeTitle": "收藏小发现的家",
@@ -799,6 +879,14 @@ const COPY = {
     "preview": "预览草地",
     "stop": "停止预览",
     "musicTitle": "可以关闭音乐吗？",
-    "musicDesc": "切换页面时，背景音乐会继续播放。听音和唱歌游戏开始时，背景音乐会自动暂停。音乐和音效可以分别关闭。"
+    "musicDesc": "切换页面时，背景音乐会继续播放。听音和唱歌游戏开始时，背景音乐会自动暂停。音乐和音效可以分别关闭。",
+    "measureTitle": "探索大小、长短、轻重和水量",
+    "measureDesc": "比较大小动物、长短毛毛虫、轻重物品，以及水量不同的杯子。没有数字和计时器。",
+    "varietyTitle": "发现更多图画和星星图案",
+    "varietyDesc": "连接点线完成30幅绘本图画，并探索十二种不同的星座。孩子可以自己选择何时继续。",
+    "creativeTitle": "创作、变换，再试一次",
+    "creativeDesc": "搭起多层蛋糕，换披萨和冰淇淋的形状，装饰陶器、倒入彩砂。每次选择都会改变画面，孩子可以自己决定何时继续。",
+    "puzzleTitle": "拼一幅新的动物拼图",
+    "puzzleDesc": "选择2、4、6或8块拼图。点击拼图块和对应位置，也可以拖动。发现24种动物，准备好后再换一张。"
   }
 };

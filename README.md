@@ -2,7 +2,11 @@
 
 The static landing page presents 108 offline games across eight worlds in 11 languages. All games are open for the first seven days. One game per world stays free, including My Little Garden in the Studio.
 
-Version 1.1.0 adds Milo and Lila’s home, a garden, a local album and six islands. The paw on the main map opens the house. The book in Piano, Painting and Cars opens three optional variations, and finished creations go home on their own. The landing section uses the existing friends and world illustrations. Verify the copy in all 11 languages and keep publication aligned with app availability.
+Version 1.3.0 adds Milo and Lila’s home, a garden, a local album and six islands. The paw on the main map opens the house. The book in Piano, Painting and Cars opens three optional variations, and finished creations go home on their own. The landing section uses the existing friends and world illustrations. Verify the copy in all 11 languages and keep publication aligned with app availability.
+
+The Big & Small game now explores four early measurement ideas through pictures: size, length, weight and amount of water. The landing page describes the comparisons without numbers, scores or timers. Keep that copy aligned if the game interaction changes.
+
+Connect the Dots offers 30 selectable outline drawings with varied reveal colors and a shuffled Next order. Stars now has twelve constellation patterns and waits for the child to choose when to continue. The landing page describes both experiences in all 11 languages.
 
 Background music keeps playing as you move between screens. Music pauses during listening and singing games. Families can mute music and sound effects independently. The landing page demonstrates the flower piano and meadow without requesting microphone access or using analytics.
 
@@ -44,3 +48,5 @@ Open `landing/index.html` locally. Use the language menu or append `?lang=fa` to
 Move the mouse across the flowers. Each key should bounce once and play its local WAV sample, stopping the previous note. Leave and re-enter a key to replay it. If the browser blocks audio on a fresh visit, click a flower once to enable sound.
 
 On touchscreens, tap a flower. With a keyboard, use Tab and Enter or Space. Check that the flower responds even when muted and gives a smaller pulse with reduced motion enabled.
+
+Recent play updates add twelve constellation patterns and 30 Connect the Dots drawings, child-chosen variations in creative play, and a 24-animal jigsaw with 2-, 4-, 6- and 8-piece layouts. The landing copy is localized in all 11 supported languages. Keep puzzle controls, animal count and creative-game examples aligned with the app.
