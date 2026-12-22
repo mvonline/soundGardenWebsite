@@ -50,3 +50,7 @@ Move the mouse across the flowers. Each key should bounce once and play its loca
 On touchscreens, tap a flower. With a keyboard, use Tab and Enter or Space. Check that the flower responds even when muted and gives a smaller pulse with reduced motion enabled.
 
 Recent play updates add twelve constellation patterns and 30 Connect the Dots drawings, child-chosen variations in creative play, and a 24-animal jigsaw with 2-, 4-, 6- and 8-piece layouts. The landing copy is localized in all 11 supported languages. Keep puzzle controls, animal count and creative-game examples aligned with the app.
+
+The app's shared SVG pop feedback was corrected so animated objects keep their authored positions. Brush Teeth and Wash Hands now respond to contact on each individual tooth or hand mark; Little Doctor keeps the current plush patient until the child chooses another. The landing page still presents these as part of the 108-game Home & Sleep collection; update its localized copy only if these mechanics become a featured promotion.
+
+The newer games now follow Bath Time's visual craft direction through shared watercolor environments and a selected Milo/Lila companion, while keeping each game's own setting and interactive subject. The landing hero already uses the same watercolor family; keep future screenshots and featured game art aligned with the app after the product designer reviews the refactor.
