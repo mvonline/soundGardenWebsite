@@ -1,6 +1,6 @@
 # Sound Garden Landing Page (GitHub Pages)
 
-The static landing page presents 64 offline games across eight worlds in 11 languages. All games are open for the first seven days. One game per world stays free, including My Little Garden in the Studio.
+The static landing page presents 108 offline games across eight worlds in 11 languages. All games are open for the first seven days. One game per world stays free, including My Little Garden in the Studio.
 
 Version 1.1.0 adds Milo and Lila’s home, a garden, a local album and six islands. The paw on the main map opens the house. The book in Piano, Painting and Cars opens three optional variations, and finished creations go home on their own. The landing section uses the existing friends and world illustrations. Verify the copy in all 11 languages and keep publication aligned with app availability.
 
