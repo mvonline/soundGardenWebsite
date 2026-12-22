@@ -112,6 +112,76 @@ const WORLDS = [
         "tr": "Baloncuk Çayırı",
         "ja": "しゃぼんだま草原",
         "zh": "泡泡草地"
+      },
+      {
+        "id": "hideandseek",
+        "en": "Hide & Seek",
+        "sv": "Kurragömma",
+        "fa": "قایم‌باشک",
+        "ar": "لعبة الغميضة",
+        "es": "El Escondite",
+        "de": "Versteckspiel",
+        "fr": "Cache-Cache",
+        "it": "Nascondino",
+        "tr": "Saklambaç",
+        "ja": "かくれんぼ",
+        "zh": "捉迷藏"
+      },
+      {
+        "id": "harvest",
+        "en": "Garden Harvest",
+        "sv": "Trädgårdsskörd",
+        "fa": "برداشت باغچه",
+        "ar": "حصاد الحديقة",
+        "es": "Cosecha del Jardín",
+        "de": "Gartenernte",
+        "fr": "Récolte du Jardin",
+        "it": "Raccolto in Giardino",
+        "tr": "Bahçe Hasadı",
+        "ja": "しゅうかくあそび",
+        "zh": "花园采摘"
+      },
+      {
+        "id": "farming",
+        "en": "Little Farmer",
+        "sv": "Lilla Bonden",
+        "fa": "کشاورز کوچولو",
+        "ar": "المزارع الصغير",
+        "es": "Pequeño Granjero",
+        "de": "Kleiner Bauer",
+        "fr": "Petit Fermier",
+        "it": "Piccolo Contadino",
+        "tr": "Minik Çiftçi",
+        "ja": "ちいさな農家",
+        "zh": "小小农夫"
+      },
+      {
+        "id": "plantcare",
+        "en": "Plant Care",
+        "sv": "Ta Hand om Växter",
+        "fa": "نگهداری از گیاهان",
+        "ar": "العناية بالنباتات",
+        "es": "Cuida las Plantas",
+        "de": "Pflanzen pflegen",
+        "fr": "Soin des Plantes",
+        "it": "Cura le Piante",
+        "tr": "Bitki Bakımı",
+        "ja": "お花のおせわ",
+        "zh": "照顾小植物"
+      },
+      {
+        "id": "ecoclean",
+        "en": "Keep Park Clean",
+        "sv": "Håll Parken Ren",
+        "fa": "حفظ محیط زیست",
+        "ar": "حماية البيئة",
+        "es": "Cuida el Parque",
+        "de": "Park aufräumen",
+        "fr": "Protège la Nature",
+        "it": "Parco Pulito",
+        "tr": "Doğayı Koru",
+        "ja": "公園をきれいに",
+        "zh": "环保小卫士"
       }
     ]
   },
@@ -850,6 +920,20 @@ const WORLDS = [
         "tr": "Deniz Altı",
         "ja": "うみのなか",
         "zh": "海底世界"
+      },
+      {
+        "id": "petcare",
+        "en": "Pet Care",
+        "sv": "Ta Hand om Djur",
+        "fa": "نگهداری از حیوانات",
+        "ar": "العناية بالحيوانات",
+        "es": "Cuida Mascotas",
+        "de": "Haustiere pflegen",
+        "fr": "Soin des Animaux",
+        "it": "Cura gli Animali",
+        "tr": "Evcil Hayvan Bakımı",
+        "ja": "ペットのおせわ",
+        "zh": "照顾小宠物"
       }
     ]
   },
@@ -994,6 +1078,76 @@ const WORLDS = [
         "tr": "Sesli Balon",
         "ja": "こえのふうせん",
         "zh": "声音气球"
+      },
+      {
+        "id": "tidyroom",
+        "en": "Tidy the Room",
+        "sv": "Städa Rummet",
+        "fa": "مرتب کردن اتاق",
+        "ar": "ترتيب الغرفة",
+        "es": "Ordena el Cuarto",
+        "de": "Zimmer aufräumen",
+        "fr": "Range ta Chambre",
+        "it": "Riordina la Stanza",
+        "tr": "Odayı Topla",
+        "ja": "おかたづけ",
+        "zh": "整理房间"
+      },
+      {
+        "id": "toysort",
+        "en": "Sort the Toys",
+        "sv": "Sortera Leksaker",
+        "fa": "دسته‌بندی اسباب‌بازی‌ها",
+        "ar": "فرز الألعاب",
+        "es": "Clasifica Juguetes",
+        "de": "Spielzeug sortieren",
+        "fr": "Trie les Jouets",
+        "it": "Ordina i Giochi",
+        "tr": "Oyuncakları Ayır",
+        "ja": "おもちゃわけ",
+        "zh": "玩具分类"
+      },
+      {
+        "id": "socks",
+        "en": "Match the Socks",
+        "sv": "Para ihop Strumpor",
+        "fa": "جفت کردن جوراب‌ها",
+        "ar": "مطابقة الجوارب",
+        "es": "Empareja Calcetines",
+        "de": "Socken paaren",
+        "fr": "Paires de Chaussettes",
+        "it": "Abbina i Calzini",
+        "tr": "Çorapları Eşleştir",
+        "ja": "くつしたあわせ",
+        "zh": "配对小袜子"
+      },
+      {
+        "id": "lostroom",
+        "en": "Find Lost Things",
+        "sv": "Hitta Borttappat",
+        "fa": "اشیای گم‌شده اتاق",
+        "ar": "الأشياء المفقودة",
+        "es": "Busca en el Cuarto",
+        "de": "Verlorene Sachen",
+        "fr": "Objets Perdus",
+        "it": "Trova gli Oggetti",
+        "tr": "Kayıp Eşyaları Bul",
+        "ja": "なくしもの探し",
+        "zh": "找找小物件"
+      },
+      {
+        "id": "firesafety",
+        "en": "Fire Safety",
+        "sv": "Brandsäkerhet",
+        "fa": "ایمنی در برابر آتش",
+        "ar": "السلامة من النار",
+        "es": "Seguridad con Fuego",
+        "de": "Sicher bei Feuer",
+        "fr": "Sécurité Incendie",
+        "it": "Sicurezza Fuoco",
+        "tr": "Ateş Güvenliği",
+        "ja": "火のようじん",
+        "zh": "防火安全"
       }
     ]
   }
