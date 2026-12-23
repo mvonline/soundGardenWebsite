@@ -54,3 +54,5 @@ Recent play updates add twelve constellation patterns and 30 Connect the Dots dr
 The app's shared SVG pop feedback was corrected so animated objects keep their authored positions. Brush Teeth and Wash Hands now respond to contact on each individual tooth or hand mark; Little Doctor keeps the current plush patient until the child chooses another. The landing page still presents these as part of the 108-game Home & Sleep collection; update its localized copy only if these mechanics become a featured promotion.
 
 The newer games now follow Bath Time's visual craft direction through shared watercolor environments and a selected Milo/Lila companion, while keeping each game's own setting and interactive subject. The landing hero already uses the same watercolor family; keep future screenshots and featured game art aligned with the app after the product designer reviews the refactor.
+
+The world picker introduces train patterns, ring models and open ice cream play in 11 languages. Publish these examples alongside the matching app release.
