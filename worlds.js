@@ -582,20 +582,6 @@ const WORLDS = [
         "tr": "Hayvan Otobüsü",
         "ja": "どうぶつバス",
         "zh": "动物巴士"
-      },
-      {
-        "id": "policecar",
-        "en": "Little Police Car",
-        "fa": "ماشین پلیس کوچولو",
-        "ar": "سيارة الشرطة الصغيرة",
-        "sv": "Lilla Polisbilen",
-        "es": "Coche de Policía",
-        "de": "Kleines Polizeiauto",
-        "fr": "Petite Voiture de Police",
-        "it": "Auto della Polizia",
-        "tr": "Minik Polis Arabası",
-        "ja": "パトカーごっこ",
-        "zh": "小小警车"
       }
     ]
   },
