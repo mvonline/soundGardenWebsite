@@ -582,6 +582,20 @@ const WORLDS = [
         "tr": "Hayvan Otobüsü",
         "ja": "どうぶつバス",
         "zh": "动物巴士"
+      },
+      {
+        "id": "policecar",
+        "en": "Little Police Car",
+        "fa": "ماشین پلیس کوچولو",
+        "ar": "سيارة الشرطة الصغيرة",
+        "sv": "Lilla Polisbilen",
+        "es": "Coche de Policía",
+        "de": "Kleines Polizeiauto",
+        "fr": "Petite Voiture de Police",
+        "it": "Auto della Polizia",
+        "tr": "Minik Polis Arabası",
+        "ja": "パトカーごっこ",
+        "zh": "小小警车"
       }
     ]
   },
@@ -1094,6 +1108,20 @@ const WORLDS = [
         "tr": "Kağıt Origami",
         "ja": "おりがみ",
         "zh": "趣味折纸"
+      },
+      {
+        "id": "dolldress",
+        "en": "Doll Dress-Up",
+        "fa": "لباس پوشاندن به عروسک",
+        "ar": "تلبيس الدمية",
+        "sv": "Klä Dockan",
+        "es": "Viste a la Muñeca",
+        "de": "Puppe anziehen",
+        "fr": "Habille la Poupée",
+        "it": "Vesti la Bambola",
+        "tr": "Bebek Giydirme",
+        "ja": "おにんぎょう着せ替え",
+        "zh": "娃娃换装"
       }
     ]
   },
@@ -1378,6 +1406,34 @@ const WORLDS = [
         "tr": "Gizli Tekneler",
         "ja": "かくれんぼボート",
         "zh": "隐藏小船"
+      },
+      {
+        "id": "carrotgrid",
+        "en": "Carrot Garden Hints",
+        "fa": "مزرعهٔ هویج‌ها",
+        "ar": "حديقة الجزر",
+        "sv": "Morotsrutnät",
+        "es": "Huerto de Zanahorias",
+        "de": "Karotten-Garten",
+        "fr": "Jardin des Carottes",
+        "it": "Orto delle Carote",
+        "tr": "Havuç Bahçesi",
+        "ja": "にんじんガーデン",
+        "zh": "胡萝卜菜园"
+      },
+      {
+        "id": "ladybugclue",
+        "en": "Ladybug Meadow",
+        "fa": "کفشدوزک‌های همسایه",
+        "ar": "مرج الدعسوقة",
+        "sv": "Nyckelpigeängen",
+        "es": "Prado de Mariquitas",
+        "de": "Marienkäfer-Wiese",
+        "fr": "Pré des Coccinelles",
+        "it": "Prato delle Coccinelle",
+        "tr": "Uğur Böceği Çayırı",
+        "ja": "てんとうむしの原っぱ",
+        "zh": "瓢虫草地"
       }
     ]
   },
@@ -1806,6 +1862,48 @@ const WORLDS = [
         "tr": "Günlük Saat",
         "ja": "いちにちのとけい",
         "zh": "一日作息钟"
+      },
+      {
+        "id": "laundry",
+        "en": "Little Laundry",
+        "fa": "لباس‌های کثیف",
+        "ar": "غسيل الملابس",
+        "sv": "Lilla Tvätten",
+        "es": "Pequeña Lavandería",
+        "de": "Kleine Wäsche",
+        "fr": "Petite Lessive",
+        "it": "Piccolo Bucato",
+        "tr": "Minik Çamaşır",
+        "ja": "おせんたくごっこ",
+        "zh": "小小洗衣机"
+      },
+      {
+        "id": "babyfeed",
+        "en": "Feed Little Baby",
+        "fa": "غذا دادن به نی‌نی",
+        "ar": "إطعام الطفل",
+        "sv": "Mata Bebisen",
+        "es": "Alimenta al Bebé",
+        "de": "Baby füttern",
+        "fr": "Nourris Bébé",
+        "it": "Pappa al Bebè",
+        "tr": "Bebek Besleme",
+        "ja": "あかちゃんごはん",
+        "zh": "喂小宝宝"
+      },
+      {
+        "id": "dollhouse",
+        "en": "Cozy Dollhouse",
+        "fa": "عروسک‌بازی در خانه",
+        "ar": "بيت الدمى",
+        "sv": "Mysiga Dockhuset",
+        "es": "Casa de Muñecas",
+        "de": "Gemütliches Puppenhaus",
+        "fr": "Maison de Poupée",
+        "it": "Casa delle Bambole",
+        "tr": "Şirin Bebek Evi",
+        "ja": "ドールハウス",
+        "zh": "温馨娃娃屋"
       }
     ]
   }
