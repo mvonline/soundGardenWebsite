@@ -1,6 +1,6 @@
 # Sound Garden Landing Page (GitHub Pages)
 
-The static landing page presents 108 offline games across eight worlds in 11 languages. All games are open for the first seven days. One game per world stays free, including My Little Garden in the Studio.
+The static landing page presents 111 offline games across eight worlds in 11 languages. All games are open for the first seven days. One game per world stays free, including My Little Garden in the Studio.
 
 Version 1.3.0 adds Milo and Lila’s home, a garden, a local album and six islands. The paw on the main map opens the house. The book in Piano, Painting and Cars opens three optional variations, and finished creations go home on their own. The landing section uses the existing friends and world illustrations. Verify the copy in all 11 languages and keep publication aligned with app availability.
 
@@ -51,6 +51,6 @@ On touchscreens, tap a flower. With a keyboard, use Tab and Enter or Space. Chec
 
 Recent play updates add twelve constellation patterns and 30 Connect the Dots drawings, child-chosen variations in creative play, and a 24-animal jigsaw with 2-, 4-, 6- and 8-piece layouts. The landing copy is localized in all 11 supported languages. Keep puzzle controls, animal count and creative-game examples aligned with the app.
 
-The app's shared SVG pop feedback was corrected so animated objects keep their authored positions. Brush Teeth and Wash Hands now respond to contact on each individual tooth or hand mark; Little Doctor keeps the current plush patient until the child chooses another. The landing page still presents these as part of the 108-game Home & Sleep collection; update its localized copy only if these mechanics become a featured promotion.
+The app's shared SVG pop feedback was corrected so animated objects keep their authored positions. Brush Teeth and Wash Hands now respond to contact on each individual tooth or hand mark; Little Doctor keeps the current plush patient until the child chooses another. The landing page still presents these as part of the 111-game collection (including Little Clock Match, Day & Clock Routine, and Hidden Boats); update its localized copy only if these mechanics become a featured promotion.
 
 The newer games now follow Bath Time's visual craft direction through shared watercolor environments and a selected Milo/Lila companion, while keeping each game's own setting and interactive subject. The landing hero already uses the same watercolor family; keep future screenshots and featured game art aligned with the app after the product designer reviews the refactor.

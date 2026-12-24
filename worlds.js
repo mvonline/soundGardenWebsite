@@ -810,6 +810,20 @@ const WORLDS = [
         "tr": "İlk Kelimeler",
         "ja": "はじめてのことば",
         "zh": "启蒙第一词"
+      },
+      {
+        "id": "clockmatch",
+        "en": "Little Clock Match",
+        "fa": "ساعت کوچولو",
+        "ar": "الساعة الصغيرة",
+        "sv": "Lilla Klockan",
+        "es": "Pequeño Reloj",
+        "de": "Kleine Uhr",
+        "fr": "Petite Horloge",
+        "it": "Piccolo Orologio",
+        "tr": "Minik Saat",
+        "ja": "ちいさなとけい",
+        "zh": "小小钟表"
       }
     ]
   },
@@ -1350,6 +1364,20 @@ const WORLDS = [
         "tr": "Noktaları Birleştir",
         "ja": "てんつなぎ",
         "zh": "连点成画"
+      },
+      {
+        "id": "hiddenboats",
+        "en": "Hidden Boats",
+        "fa": "قایق‌های مخفی",
+        "ar": "القوارب المخفية",
+        "sv": "Gömda Båtar",
+        "es": "Barcos Ocultos",
+        "de": "Versteckte Boote",
+        "fr": "Bateaux Cachés",
+        "it": "Barche Nascoste",
+        "tr": "Gizli Tekneler",
+        "ja": "かくれんぼボート",
+        "zh": "隐藏小船"
       }
     ]
   },
@@ -1764,6 +1792,20 @@ const WORLDS = [
         "tr": "Sofrayı Kur",
         "ja": "テーブルじゅんび",
         "zh": "摆摆小餐桌"
+      },
+      {
+        "id": "clockday",
+        "en": "Day & Clock Routine",
+        "fa": "ساعت و کارهای روزانه",
+        "ar": "ساعة روتين اليوم",
+        "sv": "Dagens Klocka",
+        "es": "Reloj del Día",
+        "de": "Tagesuhr",
+        "fr": "Horloge de la Journée",
+        "it": "Orologio della Giornata",
+        "tr": "Günlük Saat",
+        "ja": "いちにちのとけい",
+        "zh": "一日作息钟"
       }
     ]
   }
