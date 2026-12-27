@@ -1,0 +1,16 @@
+{
+  "name": "Sound Garden — Calm Music & Creative Play",
+  "short_name": "Sound Garden",
+  "description": "117 gentle offline games with Milo and Lila for children aged 2–5. Zero ads, zero tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

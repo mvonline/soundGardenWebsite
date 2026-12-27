@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://soundgarden.vafa.one/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soundgarden.vafa.one/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soundgarden.vafa.one/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://soundgarden.vafa.one/?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://soundgarden.vafa.one/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://soundgarden.vafa.one/?lang=sv"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://soundgarden.vafa.one/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://soundgarden.vafa.one/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soundgarden.vafa.one/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://soundgarden.vafa.one/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://soundgarden.vafa.one/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soundgarden.vafa.one/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://soundgarden.vafa.one/?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://soundgarden.vafa.one/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soundgarden.vafa.one/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soundgarden.vafa.one/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://soundgarden.vafa.one/privacy-fa.html"/>
+  </url>
+  <url>
+    <loc>https://soundgarden.vafa.one/privacy-fa.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soundgarden.vafa.one/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soundgarden.vafa.one/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://soundgarden.vafa.one/privacy-fa.html"/>
+  </url>
+  <url>
+    <loc>https://soundgarden.vafa.one/terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soundgarden.vafa.one/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soundgarden.vafa.one/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://soundgarden.vafa.one/terms-fa.html"/>
+  </url>
+  <url>
+    <loc>https://soundgarden.vafa.one/terms-fa.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soundgarden.vafa.one/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soundgarden.vafa.one/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://soundgarden.vafa.one/terms-fa.html"/>
+  </url>
+</urlset>
