@@ -61,13 +61,9 @@ function syncStoreButtons() {
 const defaultTitle = document.title;
 const metaDescEl = document.querySelector('meta[name="description"]');
 const defaultDesc = metaDescEl ? metaDescEl.getAttribute('content') : '';
-const canonicalEl = document.querySelector('link[rel="canonical"]');
 function localizeControls(lang, c) {
   document.title = c.pageTitle || defaultTitle;
   if (metaDescEl) metaDescEl.setAttribute('content', c.heroLead || defaultDesc);
-  if (canonicalEl) {
-    canonicalEl.setAttribute('href', lang === 'en' ? 'https://soundgarden.vafa.one/' : 'https://soundgarden.vafa.one/?lang=' + lang);
-  }
   document.querySelector('select').setAttribute('aria-label', c.languageLabel || 'Language');
   document.getElementById('world-tabs').setAttribute('aria-label', c.worldsHeading);
   document.querySelectorAll('[data-alt]').forEach(img => {
