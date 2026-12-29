@@ -34,6 +34,7 @@ h1{font-size:clamp(44px,6vw,94px);letter-spacing:-.025em;line-height:1.01}
 h1 em{display:block;color:var(--red);font-style:normal}
 :dir(rtl):is(h1,h2,h3){line-height:1.42;letter-spacing:0}
 :lang(sv) h1,:dir(rtl) h1{font-size:clamp(48px,5.4vw,79px)}
+.hero .hero-trust{margin:-8px 0 22px;font-size:clamp(15px,1.2vw,18px);font-weight:600;color:#28514e}
 .hero p{margin:18px 0 22px;max-width:min(93%,480px);font-size:clamp(18px,1.52vw,22px);line-height:1.55}
 .store-actions{gap:14px;flex-wrap:wrap}
 .store-btn{direction:ltr;gap:10px;text-align:left;background:var(--ink);color:white;padding:11px 18px;border-radius:15px;line-height:1.1}
